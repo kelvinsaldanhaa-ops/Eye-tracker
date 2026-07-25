@@ -1,0 +1,212 @@
+{
+  "project": {
+    "name": "Projeto META Mouse Ocular",
+    "shortName": "Mouse Ocular",
+    "version": "0.1.0",
+    "status": "Em desenvolvimento",
+    "tagline": "Controle o computador com os olhos e gestos faciais.",
+    "description": "Um software acadêmico de rastreamento ocular criado para apoiar pessoas com limitações motoras, oferecendo uma forma mais acessível de interagir com o computador.",
+    "audience": "Pessoas com limitações motoras, estudantes, pesquisadores e instituições interessadas em tecnologia assistiva.",
+    "github": "https://github.com/seu-usuario/projeto-meta-mouse-ocular",
+    "email": "contato@projetometa.dev",
+    "year": "2026",
+    "demoUrl": "",
+    "tutorialVideoUrl": "",
+    "siteUrl": "https://seu-usuario.github.io/projeto-meta-mouse-ocular/"
+  },
+  "hero": {
+    "eyebrow": "Tecnologia assistiva para interação digital",
+    "title": "Mouse ocular para tornar o computador mais acessível.",
+    "subtitle": "Rastreamento ocular e gestos faciais transformados em comandos de mouse.",
+    "primaryCta": "Baixar software",
+    "secondaryCta": "Ver demonstração"
+  },
+  "about": [
+    {
+      "icon": "target",
+      "title": "Problema",
+      "text": "Muitas pessoas com limitações motoras enfrentam barreiras para usar mouse, teclado e interfaces convencionais."
+    },
+    {
+      "icon": "eye",
+      "title": "Objetivo",
+      "text": "Criar uma alternativa simples e acessível para controlar o computador usando a webcam, os olhos e expressões faciais."
+    },
+    {
+      "icon": "heart",
+      "title": "Impacto social",
+      "text": "O projeto busca ampliar autonomia, inclusão digital e participação em atividades escolares, profissionais e pessoais."
+    }
+  ],
+  "workflow": [
+    "Webcam",
+    "Detecção facial",
+    "Rastreamento ocular",
+    "Reconhecimento de gestos",
+    "Controle do computador"
+  ],
+  "stats": [
+    {
+      "label": "Taxa de acerto",
+      "value": "Em teste",
+      "note": "Métrica preparada para futuras medições."
+    },
+    {
+      "label": "Tempo de resposta",
+      "value": "Em análise",
+      "note": "Será atualizado após novos testes."
+    },
+    {
+      "label": "Testes realizados",
+      "value": "0+",
+      "note": "Substitua pelo total validado pela equipe."
+    },
+    {
+      "label": "Precisão",
+      "value": "A definir",
+      "note": "Campo pronto para resultados oficiais."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026",
+      "title": "Pesquisa e prototipagem",
+      "text": "Estudo de bibliotecas, testes iniciais com webcam e validação do conceito."
+    },
+    {
+      "date": "Próxima etapa",
+      "title": "Primeira versão pública",
+      "text": "Publicação do instalador e documentação de uso para demonstração na META."
+    },
+    {
+      "date": "Futuro",
+      "title": "Melhorias de calibração",
+      "text": "Aprimoramento da precisão, perfis de usuário e ajustes de sensibilidade."
+    }
+  ],
+  "technologies": [
+    {
+      "name": "Python",
+      "description": "Linguagem principal do software."
+    },
+    {
+      "name": "OpenCV",
+      "description": "Processamento de imagem da webcam."
+    },
+    {
+      "name": "MediaPipe",
+      "description": "Detecção facial e pontos de referência."
+    },
+    {
+      "name": "NumPy",
+      "description": "Cálculos e manipulação de dados."
+    },
+    {
+      "name": "PyAutoGUI",
+      "description": "Controle do cursor e cliques."
+    },
+    {
+      "name": "Tkinter",
+      "description": "Interface simples de configuração."
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Mouse Ocular para Windows",
+      "version": "0.1.0",
+      "status": "Download indisponível",
+      "date": "Em breve",
+      "size": "A definir",
+      "compatibility": "Windows 10 ou superior",
+      "download_url": "",
+      "releaseNotes": [
+        "Área preparada para a primeira versão pública.",
+        "O botão será ativado automaticamente quando um link de download for informado.",
+        "Recomendado usar em ambiente iluminado e com webcam funcional."
+      ]
+    }
+  ],
+  "installation": [
+    {
+      "title": "Baixe o software",
+      "description": "Clique no botão de download e salve o instalador em seu computador.",
+      "image": ""
+    },
+    {
+      "title": "Execute o instalador",
+      "description": "Abra o arquivo baixado e siga as instruções da tela.",
+      "image": ""
+    },
+    {
+      "title": "Permita acesso à webcam",
+      "description": "O software precisa da câmera para detectar rosto, olhos e gestos faciais.",
+      "image": ""
+    },
+    {
+      "title": "Configure os gestos",
+      "description": "Ajuste sensibilidade, comandos e preferências conforme sua necessidade.",
+      "image": ""
+    },
+    {
+      "title": "Comece a usar",
+      "description": "Controle o cursor com os olhos e use gestos faciais para executar ações.",
+      "image": ""
+    }
+  ],
+  "faq": [
+    {
+      "question": "O software já está disponível para download?",
+      "answer": "Ainda não. A página de download está preparada para receber o instalador assim que a primeira versão pública estiver pronta."
+    },
+    {
+      "question": "Preciso de equipamentos especiais?",
+      "answer": "A proposta inicial é funcionar com uma webcam comum, desde que haja boa iluminação e enquadramento adequado do rosto."
+    },
+    {
+      "question": "O projeto funciona sem internet?",
+      "answer": "Sim. A ideia é que o software funcione localmente no computador após a instalação."
+    },
+    {
+      "question": "Posso usar em qualquer sistema operacional?",
+      "answer": "A primeira versão está planejada para Windows. Outras plataformas podem ser estudadas futuramente."
+    }
+  ],
+  "team": [
+    {
+      "name": "Nome do Integrante",
+      "role": "Desenvolvimento",
+      "description": "Responsável por pesquisa, implementação e testes do software.",
+      "photo": ""
+    },
+    {
+      "name": "Nome do Integrante",
+      "role": "UX e documentação",
+      "description": "Responsável por experiência de uso, site e materiais de apoio.",
+      "photo": ""
+    }
+  ],
+  "acknowledgements": [
+    "Professores orientadores da META",
+    "Instituição de ensino",
+    "Comunidade de tecnologia assistiva",
+    "Projetos e bibliotecas de código aberto"
+  ],
+  "references": [
+    {
+      "title": "OpenCV",
+      "url": "https://opencv.org/"
+    },
+    {
+      "title": "MediaPipe",
+      "url": "https://developers.google.com/mediapipe"
+    },
+    {
+      "title": "WCAG",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+    }
+  ],
+  "contact": {
+    "email": "contato@projetometa.dev",
+    "github": "https://github.com/seu-usuario/projeto-meta-mouse-ocular"
+  }
+}
